@@ -5,7 +5,7 @@ const express = require("express");
 const router = express.Router();
 
 // Import du contrôleur qui contient la logique de la page d'accueil
-const accueilController = require("../controllers/accueilControllers");
+const accueilController = require("../controllers/accueilController");
 
 // Maintenant, je trace ma route en utilisant le routeur Express et en appelant la fonction du contrôleur qui affiche la page d'accueil
 router.get("/", accueilController.accueilView);

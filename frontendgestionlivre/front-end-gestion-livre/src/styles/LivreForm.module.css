@@ -1,0 +1,43 @@
+.formSection {
+  width: min(92%, 780px);
+  margin: 32px auto 0;
+  padding: 28px;
+  background: #fffaf4;
+  border: 1px solid #e5d3be;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(90, 56, 26, 0.08);
+}
+
+.formSection h2 {
+  margin-top: 0;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d4b899;
+  border-radius: 12px;
+  font: inherit;
+  background: #fff;
+}
+
+.button {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #7d4a21;
+  color: #fffaf2;
+  font: inherit;
+  cursor: pointer;
+}
+
+.message {
+  margin-bottom: 0;
+  color: #6d3d14;
+}

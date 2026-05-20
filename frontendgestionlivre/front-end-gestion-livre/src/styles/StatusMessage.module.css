@@ -1,0 +1,9 @@
+.statusSection {
+  width: min(92%, 780px);
+  margin: 28px auto 0;
+  padding: 16px 20px;
+  background: #fdf6ee;
+  border-left: 6px solid #9c6a3b;
+  border-radius: 12px;
+  color: #5a3f2d;
+}

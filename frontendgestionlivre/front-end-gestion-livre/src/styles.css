@@ -4,25 +4,11 @@
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f5f5;
-  color: #1f2937;
+  font-family: Georgia, "Times New Roman", serif;
+  background: linear-gradient(180deg, #f6efe4 0%, #efe4d1 100%);
+  color: #2f241f;
 }
 
-.app-shell {
+#root {
   min-height: 100vh;
-  display: grid;
-  place-items: center;
-  padding: 24px;
-}
-
-.card {
-  width: min(100%, 640px);
-  padding: 32px;
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-}
-
-.card h1 {
-  margin-top: 0;
 }

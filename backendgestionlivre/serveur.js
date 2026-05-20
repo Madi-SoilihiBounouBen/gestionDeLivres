@@ -1,22 +1,17 @@
-require("dotenv").config();
+// Le fichier myserver.js a pour mission de créer le serveur de l'aplication 
 
+// J'importe le package HTTP
+const http = require("http");
+
+// J'importe l'application app.js
 const app = require("./app");
-const { sequelize } = require("./models");
 
-const port = process.env.PORT || 3012;
+// Je crée un serveur
+const serveur = http.createServer(app);
 
-async function startServer() {
-  try {
-    await sequelize.authenticate();
-    await sequelize.sync({ alter: false });
-    console.log("Connexion MySQL reussie.");
-  } catch (error) {
-    console.error("Connexion MySQL impossible :", error.message);
-  }
+const numeroPort = 3012; // Je définis le numéro de port sur lequel le serveur va écouter les requêtes entrantes. Le choix du port 3012 est arbitraire, mais il doit être supérieur à 1024 pour éviter les conflits avec les ports réservés.
 
-  app.listen(port, () => {
-    console.log(`Serveur lance sur le port ${port}`);
-  });
-}
-
-startServer();
+// Je démarre le serveur et je lui dis d'écouter sur le port défini précédemment. Lorsque le serveur est prêt à recevoir des requêtes, il exécute la fonction de rappel qui affiche un message dans la console indiquant que le serveur est à l'écoute sur le port spécifié.
+serveur.listen(numeroPort, () => {
+    console.log(`Le serveur est à l'écoute sur le port ${numeroPort}`); // Le ${numeroPort} est une interpolation de chaîne qui affiche le numéro de port sur lequel le serveur écoute.
+});

@@ -1,0 +1,69 @@
+.card {
+  list-style: none;
+  padding: 20px;
+  background: #fffaf4;
+  border: 1px solid #ead7c0;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(84, 55, 30, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin: 8px 0;
+}
+
+.editForm {
+  display: grid;
+  gap: 12px;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d4b899;
+  border-radius: 12px;
+  font: inherit;
+  background: #fff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.primaryButton,
+.secondaryButton,
+.dangerButton {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.primaryButton {
+  background: #7d4a21;
+  color: #fffaf2;
+}
+
+.secondaryButton {
+  background: #e9d8c4;
+  color: #4e3522;
+}
+
+.dangerButton {
+  background: #b64633;
+  color: #fffaf2;
+}
+
+.message {
+  margin: 14px 0 0;
+  color: #6d3d14;
+}

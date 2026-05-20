@@ -1,0 +1,13 @@
+{
+  "name": "gestiondelivres",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm --prefix backendgestionlivre run dev",
+    "dev:frontend": "npm --prefix frontendgestionlivre/front-end-gestion-livre run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

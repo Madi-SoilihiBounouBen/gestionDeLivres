@@ -12,7 +12,8 @@
   "type": "commonjs",
   "main": "serveur.js",
   "scripts": {
-    "dev": "nodemon serveur.js",
+    "dev": "node serveur.js",
+    "dev:watch": "nodemon serveur.js",
     "start": "node serveur.js"
   },
   "dependencies": {
